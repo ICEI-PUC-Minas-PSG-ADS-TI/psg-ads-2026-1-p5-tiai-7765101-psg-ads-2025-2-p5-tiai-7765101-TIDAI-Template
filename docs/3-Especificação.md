@@ -27,19 +27,21 @@ Os **Requisitos Funcionais (RF)** descrevem o que o sistema deve fazer.
 
 ## Tabela de Requisitos Funcionais
 
-| ID    | Descrição do Requisito | Prioridade |
-|-------|------------------------|------------|
-| RF-01 | O sistema deve permitir que os usuários criem uma conta informando nome, e-mail, senha e endereço. | 🔴 ALTA |
-| RF-02 | O sistema deve permitir que os usuários adicionem produtos ao carrinho de compras. | 🟡 MÉDIA |
-| RF-03 | (Descreva aqui o requisito funcional 3 do seu sistema) | (Alta/Média/Baixa) |
-| RF-04 | (Descreva aqui o requisito funcional 4 do seu sistema) | (Alta/Média/Baixa) |
-| RF-05 | (Descreva aqui o requisito funcional 5 do seu sistema) | (Alta/Média/Baixa) |
-| RF-06 | (Descreva aqui o requisito funcional 6 do seu sistema) | (Alta/Média/Baixa) |
-| RF-07 | (Descreva aqui o requisito funcional 7 do seu sistema) | (Alta/Média/Baixa) |
-| RF-08 | (Descreva aqui o requisito funcional 8 do seu sistema) | (Alta/Média/Baixa) |
-| RF-09 | (Descreva aqui o requisito funcional 9 do seu sistema) | (Alta/Média/Baixa) |
-| RF-10 | (Descreva aqui o requisito funcional 10 do seu sistema) | (Alta/Média/Baixa) |
-
+| ID    | Descrição do Requisito                                                                   | Prioridade |
+| ----- | ---------------------------------------------------------------------------------------- | ---------- |
+| RF-01 | O sistema deve permitir que os usuários criem uma conta informando nome, e-mail e senha. | 🔴 ALTA    |
+| RF-02 | O sistema deve permitir que os usuários realizem login com e-mail e senha.               | 🔴 ALTA    |
+| RF-03 | O sistema deve armazenar os dados do usuário autenticado no navegador (localStorage).    | 🟡 MÉDIA   |
+| RF-04 | O sistema deve permitir que o usuário acesse o dashboard após o login.                   | 🔴 ALTA    |
+| RF-05 | O sistema deve permitir que o usuário envie um currículo para análise.                   | 🔴 ALTA    |
+| RF-06 | O sistema deve utilizar inteligência artificial para analisar o currículo enviado.       | 🔴 ALTA    |
+| RF-07 | O sistema deve exibir sugestões e melhorias geradas pela IA no dashboard.                | 🔴 ALTA    |
+| RF-08 | O sistema deve permitir que o usuário realize logout do sistema.                         | 🟡 MÉDIA   |
+| RF-09 | O sistema deve possuir uma página inicial (Home) com acesso ao sistema.                  | 🔴 ALTA    |
+| RF-10 | O sistema deve permitir ao usuário visualizar seus dados pessoais em uma tela de perfil. | 🟡 MÉDIA   |
+| RF-11 | O sistema deve permitir ao usuário editar nome, e-mail e telefone.                       | 🟡 MÉDIA   |
+| RF-12 | O sistema deve permitir ao usuário alterar sua senha.                                    | 🟡 MÉDIA   |
+| RF-13 | O sistema deve permitir ao usuário encerrar sua sessão a partir da tela de perfil.       | 🟡 MÉDIA   |
 ---
 
 # 3.2 Histórias de Usuário
@@ -55,43 +57,106 @@ Cada História de Usuário deve estar associada a um Requisito Funcional especí
 
 ---
 
-## Exemplos
-
-**História 1 (relacionada ao RF-01):**  
-Como usuário, quero registrar minhas tarefas para não esquecer de fazê-las.
-
-**História 2 (relacionada ao RF-02):**  
-Como administrador, quero alterar permissões para controlar o acesso ao sistema.
-
----
-
 ## Histórias do Projeto
 
 ---
 
 ### História 1 (relacionada ao RF-01)
 
-Como __________________________________________  
-Eu quero _______________________________________  
-Para que _______________________________________
+**Como usuário**  
+Eu quero criar uma conta na plataforma  
+Para que eu possa acessar as funcionalidades do sistema  
 
 ---
 
 ### História 2 (relacionada ao RF-02)
 
-Como __________________________________________  
-Eu quero _______________________________________  
-Para que _______________________________________
+**Como usuário**  
+Eu quero fazer login com meu e-mail e senha  
+Para que eu possa acessar minha conta  
 
 ---
 
-### História 3 (relacionada ao RF-__)
+### História 3 (relacionada ao RF-03)
 
-Como __________________________________________  
-Eu quero _______________________________________  
-Para que _______________________________________
+**Como usuário**  
+Eu quero permanecer autenticado no sistema  
+Para que eu não precise fazer login toda vez que acessar a plataforma  
 
 ---
+
+### História 4 (relacionada ao RF-04)
+
+**Como usuário**  
+Eu quero acessar o dashboard após o login  
+Para que eu possa visualizar minhas informações e análises  
+
+---
+
+### História 5 (relacionada ao RF-05)
+
+**Como usuário**  
+Eu quero enviar meu currículo  
+Para que ele seja analisado pelo sistema  
+
+---
+
+### História 6 (relacionada ao RF-06)
+
+**Como usuário**  
+Eu quero que a inteligência artificial analise meu currículo  
+Para identificar melhorias e pontos de destaque  
+
+---
+
+### História 7 (relacionada ao RF-07)
+
+**Como usuário**  
+Eu quero visualizar sugestões geradas pela IA  
+Para melhorar meu currículo e aumentar minhas chances no mercado  
+
+---
+
+### História 9 (relacionada ao RF-09)
+
+**Como usuário**  
+Eu quero acessar a página inicial (Home)  
+Para navegar pelas funcionalidades do sistema  
+
+---
+
+### História 10 (relacionada ao RF-10)
+
+**Como usuário**  
+Eu quero visualizar meus dados pessoais em uma tela de perfil.
+Para acompanhar as informações cadastradas na plataforma 
+
+---
+
+### História 11 (relacionada ao RF-11)
+
+**Como usuário**  
+Eu quero editar meu nome, e-mail e telefone.
+Para manter meus dados atualizados no sistema
+
+---
+
+### História 12 (relacionada ao RF-12)
+
+**Como usuário**  
+Eu quero alterar minha senha.
+Para aumentar a segurança da minha conta 
+
+---
+
+### História 13 (relacionada ao RF-13)
+
+**Como usuário**  
+Eu quero sair da minha conta pela área de perfil.
+Para encerrar minha sessão com segurança
+
+---
+
 
 > 💡 Dica: Agrupe as histórias por módulo (Cadastro, Relatórios, Pagamentos, etc.) para melhor organização.
 
@@ -113,15 +178,18 @@ Eles garantem a qualidade da solução.
 
 ## Tabela de Requisitos Não Funcionais
 
-| ID     | Descrição do Requisito | Prioridade |
-|--------|------------------------|------------|
-| RNF-01 | O sistema deve carregar as páginas em até 3 segundos. | 🟡 MÉDIA |
-| RNF-02 | O sistema deve proteger as informações dos clientes por meio de criptografia. | 🔴 ALTA |
-| RNF-03 | (Descreva aqui o requisito não funcional 3 do seu sistema) | (Alta/Média/Baixa) |
-| RNF-04 | (Descreva aqui o requisito não funcional 4 do seu sistema) | (Alta/Média/Baixa) |
-| RNF-05 | (Descreva aqui o requisito não funcional 5 do seu sistema) | (Alta/Média/Baixa) |
-| RNF-06 | (Descreva aqui o requisito não funcional 6 do seu sistema) | (Alta/Média/Baixa) |
-
+| ID     | Descrição do Requisito                                                               | Prioridade |
+| ------ | ------------------------------------------------------------------------------------ | ---------- |
+| RNF-01 | O sistema deve carregar as páginas em até 3 segundos.                                | 🟡 MÉDIA   |
+| RNF-02 | O sistema deve proteger os dados dos usuários durante a comunicação com o servidor.  | 🔴 ALTA    |
+| RNF-03 | O sistema deve possuir uma interface simples e intuitiva para facilitar o uso.       | 🔴 ALTA    |
+| RNF-04 | O sistema deve ser compatível com os principais navegadores (Chrome, Edge, Firefox). | 🟡 MÉDIA   |
+| RNF-05 | O sistema deve estar disponível para acesso via dispositivos desktop.                | 🟡 MÉDIA   |
+| RNF-06 | O sistema deve manter o funcionamento estável durante o uso simultâneo por usuários. | 🟡 MÉDIA   |
+| RNF-07 | O sistema deve retornar a análise do currículo realizada pela IA em até 7 segundos.  | 🔴 ALTA    |
+| RNF-08 | O sistema deve apresentar uma interface simples e intuitiva para gerenciamento do perfil do usuário.  | 🟡 MÉDIA   |
+| RNF-09 | O sistema deve atualizar os dados do perfil e refletir as alterações no sistema sem necessidade de novo cadastro.  | 🟡 MÉDIA   |
+| RNF-10 |O sistema deve exibir feedback visual ao confirmar alterações de perfil, senha e logout.  | 🟡 MÉDIA   |
 ---
 
 # 3.4 Restrições do Projeto

@@ -82,10 +82,10 @@ Os papéis abaixo são apenas para organização do time.
 
 ##  Definição dos Papéis – Sprint 1
 
-- 👨‍💻 Tech Lead:
-- 🗄️ Arquiteto de Dados:
-- 🧪 Gerente de Qualidade:
-- 📋 Facilitador Ágil:
+- 👨‍💻 Tech Lead: Washington Junio Lima
+- 🗄️ Arquiteto de Dados: Washington Junio Lima
+- 🧪 Gerente de Qualidade: Gabriel Baumgratz de Paula Botaro
+- 📋 Facilitador Ágil: Henrique Gonçalves Sousa
 
 > Caso os papéis mudem nas próximas Sprints, atualizar neste documento.
 
@@ -135,22 +135,27 @@ O projeto pode utilizar a aba **Projects** do GitHub, porém é **OBRIGATÓRIO p
 
 | Responsável | Papel | Tarefa | Início | Prazo | Status |
 |-------------|--------|--------|--------|--------|--------|
-|             |        | Preencher Visão do Produto, ODS e Backlog no README | 12/03 | 15/03 | ❌ |
-|             |        | Criar instância do Banco de Dados | 12/03 | 16/03 | ❌ |
-|             |        | Criar repositório e estruturar pastas | 12/03 | 18/03 | ❌ |
-|             |        | Criar tela Hello World conectada à API | 15/03 | 20/03 | ❌ |
+|Henrique Gonçalves sousa |Facilitador Ágil | Preencher Visão do Produto | 12/03 | 15/03 | ✔️ |
+|Gabriel Baumgratz de Paula Botaro |Gerente de Qualidade | Preencher Visão ODS e Backlog no README | 12/03 | 15/03 | ✔️ |
+|Henrique Gonçalves sousa E Gabriel Baumgratz de Paula Botaro |Gerente de Qualidade E Facilitador Ágil   | Criar instância do Banco de Dados | 12/03 | 16/03 |✔️ |
+|Washington Junio Lima |Arquiteto de Dados | Criar repositório e estruturar pastas | 12/03 | 18/03 | ✔️ |
+|Washington Junio Lima |Arquiteto de Dados | Criar tela Hello World conectada à API | 15/03 | 20/03 | ✔️ |
 
 ---
 
 # 🟡 Sprint 2 – MVP
 
-| Responsável | Papel | Tarefa | Início | Prazo | Status |
-|-------------|--------|--------|--------|--------|--------|
-|             |        | Gerar Script do Banco de Dados | 21/03 | 24/03 | ❌ |
-|             |        | Desenvolver Fatia 1 (BD + API + Tela) | 22/03 | 30/03 | ❌ |
-|             |        | Documentar Requisitos do MVP | 25/03 | 02/04 | ❌ |
-|             |        | Revisão técnica e Merge | 02/04 | 05/04 | ❌ |
-
+| Responsável             | Papel               | Tarefa                                                                 | Início | Prazo | Status |
+|------------------------|--------------------|------------------------------------------------------------------------|--------|--------|--------|
+| Washington Junio Lima  | Arquiteto de Dados | Melhoria da interface e experiência do usuário (UI/UX) nas telas de cadastro e login | 22/03 | 05/04 | ✔️ |
+| Henrique Gonçalves Sousa  | Facilitador Ágil | Implementação da tela de perfil do usuário     | 24/03 | 05/04 | ✔️ |
+| Washington Junio Lima  | Arquiteto de Dados | Desenvolvimento da página inicial (Home) com navegação do sistema      | 25/03 | 05/04 | ✔️ |
+| Henrique Gonçalves Sousa  | Facilitador Ágil | Exibição das informações pessoais cadastradas     | 25/03 | 05/04 | ✔️ |
+| Henrique Gonçalves Sousa  | Facilitador Ágil | Funcionalidade de edição de perfil com atualização de nome, e-mail e telefone     | 25/03 | 05/04 | ✔️ |
+| Washington Junio Lima  | Arquiteto de Dados | Integração da IA no dashboard para análise de currículos               | 28/03 | 05/04 | ✔️ |
+| Washington Junio Lima  | Arquiteto de Dados | Exibição de resultados da IA (pontos fortes, fracos e sugestões)       | 30/03 | 05/04 | ✔️ |
+| Henrique Gonçalves Sousa  | Facilitador Ágil | Funcionalidade de alteração de senha    | 30/03 | 05/04 | ✔️ |
+| Henrique Gonçalves Sousa  | Facilitador Ágil | Implementação de logout diretamente na área de perfil  | 30/03 | 05/04 | ✔️ |
 ---
 
 # 🔵 Sprint 3 – Core

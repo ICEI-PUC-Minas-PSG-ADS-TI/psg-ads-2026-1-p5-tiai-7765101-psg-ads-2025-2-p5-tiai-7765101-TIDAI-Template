@@ -15,42 +15,28 @@ Apresente um **diagrama macro** demonstrando como os componentes do sistema se c
 A arquitetura deve refletir o modelo de **fatias verticais**, evidenciando o fluxo:
 
 **Front-end → API (Back-end) → Banco de Dados**
-
-Semelhante à imagem abaixo:
-
-![Exemplo de Arquitetura](https://uds.com.br/blog/wp-content/uploads/2024/09/Imagem-1-Comparativo-ilustrativo-das-diferencas-entre-front-end-e-back-end.jpg)
-
-
-
- **Fonte:** [Guia Completo de Desenvolvimento de Software - UDS](https://uds.com.br/blog/desenvolvimento-de-software-guia-completo/) <br><br>
  
- ### 📎 Inserir o Diagrama de Arquitetura do Projeto do Grupo
-🚨 O grupo deverá inserir aqui a imagem
+<img src="images/diagrama macro.png" width="80%">
 
-
----
-🔧**Ferramentas recomendadas:**
-- Draw.io
-- Lucidchart
-- Figma
-
----
-
-## 4.2 Tecnologias Utilizadas (Sprint 1)
+## 4.2 Tecnologias Utilizadas
 
 Descreva as tecnologias, linguagens, frameworks, bibliotecas e serviços escolhidos pelo Squad.
 
-| Dimensão | Tecnologia Escolhida |
-|----------|----------------------|
-| Banco de Dados (SGBD) | Ex: SQL Server, PostgreSQL ou MongoDB |
-| Back-end (API) | Ex: C# (.NET Core) |
-| Front-end / Mobile | Ex: HTML + CSS + JavaScript, React ou Flutter |
-| Hospedagem / Deploy | Ex: Azure, AWS, Render ou Railway |
-| Gestão e Versionamento | GitHub e GitHub Projects (Kanban) |
+| Dimensão                               | Tecnologia Escolhida                         |
+| -------------------------------------- | -------------------------------------------- |
+| Banco de Dados (NoSQL)                 | MongoDB Atlas com Mongoose                   |
+| Back-end (API)                         | Node.js com Express                          |
+| Front-end                              | React (Vite) com JavaScript (JSX) e CSS      |
+| Inteligência Artificial                | Google Generative AI (@google/generative-ai) |
+| Upload e Processamento de Arquivos     | Multer, pdf-parse e Mammoth                  |
+| Gerenciamento de Rotas (Front-end)     | React Router DOM                             |
+| Interface e Experiência do Usuário     | SweetAlert2 e Lucide React                   |
+| Gerenciamento de Variáveis de Ambiente | Dotenv                                       |
+| Comunicação entre sistemas             | CORS                                         |
+| Testes de API                          | Postman                                      |
+| Prototipação de Interface              | Figma                                        |
+| Gestão e Versionamento                 | GitHub e GitHub Projects (Kanban)            |
 
- ⚠️ **Observação:**
- - GitHub Pages não executa back-end.
- - Utilize apenas tecnologias realmente implementadas.
 
 ---
 
@@ -63,29 +49,60 @@ Cada Wireframe ou Mockups devem estar associados a pelo menos:
 - Um Requisito Funcional (RF-XX)
 - Uma História de Usuário
 
-
-## 📌 Exemplo Ilustrativo – Tela de Cadastro (RF-01)
+## 📌 Tela de Cadastro (RF-01)
 
 **História associada:** Como usuário, quero criar uma conta para acessar o sistema.
 
-Representação simplificada do Wireframe:
+<img src="images/cadastro.png" width="80%">
 
-<img src="images/TelaCadastro.png" width="80%">
-
-**Descrição:** A interface contempla todos os campos exigidos pelo RF-01 e permite persistência no banco após validação no backend.
+**Descrição:** A interface contempla todos os campos exigidos pelo RF-01, permitindo o cadastro do usuário de forma completa. Após a validação dos dados no backend, as informações são persistidas no banco de dados, garantindo a integridade do registro.
 
 ---
-🔧 **Ferramentas sugeridas:**
-- Figma  
-- MarvelApp  
-- Balsamiq  
+
+
+## 📌 Tela de Login (RF-02)
+
+**História associada:** Como usuário, quero fazer login com meu e-mail e senha para acessar minha conta.
+
+<img src="images/login.png" width="80%">
+
+**Descrição:** A interface de login contempla todos os campos exigidos pelo RF-02, permitindo que o usuário informe seu e-mail e senha previamente cadastrados. Os dados são validados no backend e, em caso de sucesso, o usuário é autenticado e redirecionado para o dashboard. Em caso de erro, o sistema exibe mensagens de feedback informando credenciais inválidas.
+
 ---
 
-### 📎 Inserir AQUI Wireframes/ Mockups do Projeto de Software
+## 📌 Tela de Envio de Currículo (RF-05)
 
-🚨 O grupo deverá inserir aqui a imagem
+**História associada:** Como usuário, eu quero enviar meu currículo para que ele seja analisado pelo sistema.
+
+<img src="images/envcurriculo.png" width="80%">
+
+**Descrição:** A interface permite que o usuário envie seu currículo para análise, contemplando todos os requisitos do RF-05. O sistema aceita arquivos em formatos como PDF e DOCX, realiza o upload para o backend e processa o conteúdo do documento. Após o envio, o currículo é preparado para análise pela inteligência artificial, garantindo o correto tratamento das informações.
+
+---
 
 
+## 📌 Tela Inicial / Home (RF-09)
+
+**História associada:** Como usuário, eu quero acessar a página inicial (Home) para visualizar e acessar as principais funcionalidades do sistema.
+
+<img src="images/homeo1.png" width="80%">
+<img src="images/home02.png" width="80%">
+<img src="images/home03.png" width="80%">
+
+**Descrição:** A página inicial permite que o usuário visualize informações gerais do sistema e acesse funcionalidades como cadastro, login e envio de currículo. A interface contempla todos os requisitos do RF-09, funcionando como ponto de entrada da aplicação e facilitando a navegação do usuário.
+
+---
+
+## 📌 Tela editar perfil / Editar perfil (RF-10-11-12-13)
+
+**História associada:** Como usuário, eu quero visualizar e editar meus dados pessoais para manter minhas informações atualizadas e minha conta segura.
+
+<img src="images/Editar1.png" width="80%">
+<img src="images/Editar2.png" width="80%">
+<img src="images/Editar3.png" width="80%">
+<img src="images/Editar4.png" width="80%">
+
+**Descrição:** A tela de perfil foi desenvolvida para centralizar as informações pessoais e as configurações da conta do usuário. Nela, o sistema apresenta nome, e-mail e telefone cadastrados, além de disponibilizar ações para editar perfil, alterar senha e sair da conta.
 
 ---
 
@@ -101,38 +118,72 @@ A documentação do banco seguirá a abordagem de **entrega contínua**, sendo e
 
 Para a primeira fatia vertical (MVP), o Squad deverá entregar o **script de criação das tabelas ou coleções utilizadas**.
 
-#### 🔹 Para Banco Relacional (SQL)
-
-Incluir:
-
-- Comandos `CREATE TABLE`
-- Definição de chave primária (PK)
-- Definição de chaves estrangeiras (FK)
-
-**Exemplo:**
-
-```sql
-CREATE TABLE Usuario (
-    Id INT PRIMARY KEY,
-    Nome VARCHAR(100),
-    Email VARCHAR(150) UNIQUE,
-    Senha VARCHAR(200)
-);
-```
-
 ---
 
 ### Para Banco NoSQL
 
 Incluir a estrutura dos documentos JSON (Schema).
 
-**Exemplo:**
+**users:**
 
 ```json
 {
-  "nome": "João Silva",
-  "email": "joao@email.com",
-  "senha": "hash_da_senha"
+  {
+  "_id": {
+    "$oid": "69d148cf7e3beb9fd7ab3fc8"
+  },
+  "name": "Junio",
+  "email": "junio@teste.com",
+   "phone": "999999999",
+  "password": "123456",
+  "createdAt": {
+    "$date": "2026-04-04T17:22:23.049Z"
+  },
+  "__v": 0
+}
+}
+
+```
+
+**analises:**
+
+```json
+{
+  {
+  "_id": {
+    "$oid": "69d2cd2cc86d4f38a9e496d8"
+  },
+  "nomeArquivo": "curic.docx",
+  "texto": "Washington JúnioEmail: washington.junio@email.comTelefone: (31) 99999-9999LinkedIn: linkedin.com/in/washingtonjunioGitHub: github.com/washingtonjunioBelo Horizonte – MG\n\n\n\nResumo Profissional\n\nEstudante de Tecnologia da Informação com foco em desenvolvimento de software e aplicações web. Possui experiência prática na construção de sistemas full stack utilizando JavaScript, Node.js, Express e React. Atua com bancos de dados relacionais e não relacionais, com ênfase em MongoDB.\n\nTem interesse em inteligência artificial aplicada, análise de dados e desenvolvimento de soluções escaláveis. Participa de projetos acadêmicos voltados para resolução de problemas reais, sempre buscando boas práticas de código, organização e experiência do usuário.\n\n\n\nCompetências Técnicas\n\nLinguagens: JavaScript (ES6+), C#, HTML5, CSS3, SQLFrameworks e Bibliotecas: React.js, Node.js, Express.js, Bootstrap, SweetAlert2Banco de Dados: MongoDB (Mongoose), MySQLFerramentas: Git, GitHub, VS Code, Figma, PostmanConceitos: APIs REST, CRUD, MVC, Programação Orientada a Objetos, Estruturas de Dados, NoSQL vs SQL, ACID e BASE\n\n\n\nProjetos\n\nTalentScan – Sistema de Análise de Currículos com IADesenvolvimento de aplicação web para análise automatizada de currículos utilizando inteligência artificial.Front-end desenvolvido em React com Vite, com interface moderna inspirada em aplicações SaaS.Back-end em Node.js com Express e integração com MongoDB Atlas.Implementação de sistema de autenticação com armazenamento de dados de usuários.Criação de interface interativa com feedback visual utilizando SweetAlert2.Estruturação do projeto em arquitetura organizada (controllers, models, routes e services).\n\nEcoArtes – Plataforma de Produtos SustentáveisDesenvolvimento de plataforma web para divulgação e venda de produtos artesanais e ecológicos.Foco em sustentabilidade, consumo consciente e valorização de produtores locais.Implementação de interface amigável e intuitiva voltada para experiência do usuário.\n\nSistema de Gerenciamento de ProdutosAplicação para controle de estoque com funcionalidades de cadastro, edição e exclusão de produtos.Utilização de lógica de programação para manipulação de dados e organização de informações.\n\n\n\nFormação Acadêmica\n\nGraduação em Análise e Desenvolvimento de Sistemas(Em andamento)\n\n\n\nExperiência Acadêmica e Atividades\n\nParticipação em projetos em grupo com utilização de metodologias colaborativas.Desenvolvimento de protótipos interativos no Figma com foco em usabilidade.Aplicação de testes de usabilidade e análise de comportamento do usuário.\n\n\n\nDiferenciais\n\nFacilidade de aprendizado e adaptação a novas tecnologiasBoa comunicação e trabalho em equipePerfil analítico e foco em resolução de problemasInteresse contínuo em evolução na área de tecnologia\n\n\n\n",
+  "analise": {
+    "pontosFortes": [
+      "Projetos bem detalhados e relevantes, especialmente o TalentScan, que demonstra habilidades full-stack complexas, uso de IA e boas práticas de arquitetura.",
+      "Ampla gama de competências técnicas em um stack moderno (MERN), abrangendo linguagens, frameworks, bancos de dados (SQL e NoSQL) e ferramentas essenciais.",
+      "Excelente uso de palavras-chave estratégicas e específicas da área, o que otimiza a visibilidade em sistemas ATS (Applicant Tracking Systems) e para recrutadores.",
+      "Organização clara e layout limpo, com seções bem definidas que facilitam a leitura e a compreensão rápida das qualificações do candidato.",
+      "Foco em resolução de problemas, experiência do usuário e boas práticas de código, demonstrando uma mentalidade valiosa para o desenvolvimento de software."
+    ],
+    "pontosFracos": [
+      "Ausência de experiência profissional formal (estágios, empregos de tempo integral ou freelance pagos), o que pode ser um obstáculo em algumas vagas.",
+      "A seção de 'Formação Acadêmica' é breve, sem o nome da instituição ou previsão de conclusão, e poderia incluir mais detalhes sobre o curso ou conquistas.",
+      "A seção 'Experiência Acadêmica e Atividades' é um pouco vaga e poderia ser mais específica sobre os projetos ou resultados obtidos, em vez de descrever atividades genéricas."
+    ],
+    "sugestoes": [
+      "Buscar ativamente estágios, projetos freelance ou oportunidades de voluntariado para complementar os projetos pessoais com experiência em um ambiente profissional real.",
+      "Detalhar a seção de 'Formação Acadêmica' com o nome completo da instituição de ensino e a previsão de conclusão do curso.",
+      "Quantificar os resultados dos projetos sempre que possível (ex: 'redução de X% no tempo de carregamento', 'suporte a Y usuários', 'implementação de Z funcionalidades críticas') para demonstrar impacto e valor.",
+      "Expandir a seção 'Experiência Acadêmica e Atividades' com descrições mais concretas de projetos ou tarefas, destacando as tecnologias usadas e os aprendizados, se forem diferentes dos projetos já listados."
+    ],
+    "nota": 8.5
+  },
+  "userId": {
+    "$oid": "69d148cf7e3beb9fd7ab3fc8"
+  },
+  "data": {
+    "$date": "2026-04-05T20:59:24.123Z"
+  },
+  "__v": 0
+}
 }
 ```
 
