@@ -1,25 +1,27 @@
-# TÍTULO DO PROJETO
+# TalentScan
 
-`CURSO`
+`Análise e Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Trabalho Interdisciplinar: Aplicações Inovadoras`
 
-`SEMESTRE`
+`01/2026`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O TalentScan busca melhorar a empregabilidade de pessoas através da análise automática de currículos utilizando inteligência artificial. O sistema fornece feedback sobre competências, estrutura do currículo e oportunidades de melhoria, auxiliando candidatos a se prepararem melhor para processos seletivos e aumentando suas chances de inserção no mercado de trabalho.
 
-ODS Alinhados:
+ODS Alinhados: ODS 8 – Trabalho Decente e Crescimento Econômico
+
+Muitos candidatos, especialmente estudantes e profissionais em início de carreira, enfrentam dificuldades na elaboração de currículos eficazes e não possuem acesso a orientação profissional especializada. Como consequência, acabam apresentando currículos com informações incompletas, mal estruturadas ou que não destacam adequadamente suas competências.
+Isso pode reduzir significativamente suas chances de inserção no mercado de trabalho.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Gabriel Baumgratz de Paula Botaro
+* Henrique Gonçalves Sousa 
+* Washington Junio Lima
 
 ## Orientador
 
-* Nome completo do professor 1
+* Juliana Padilha
 
 ## Instruções de utilização
 
