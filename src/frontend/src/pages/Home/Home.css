@@ -1,0 +1,94 @@
+/* ===== Home Page ===== */
+html:has(.home-container) {
+  scrollbar-gutter: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html:has(.home-container)::-webkit-scrollbar {
+  display: none;
+}
+
+.page-full {
+  min-height: 100vh;
+}
+
+.home-container {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .home-container {
+    padding: 0 1.5rem;
+  }
+}
+
+.main-content {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.home-emotional-flow {
+  width: 100%;
+}
+
+.home-insights-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.home-insights-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.home-insights-divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(74, 144, 226, 0.2) 20%,
+    rgba(74, 144, 226, 0.2) 80%,
+    transparent
+  );
+}
+
+.home-insights-divider-label {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.home-heading-page {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.home-grid-2 {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .home-grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== Support Card ===== */

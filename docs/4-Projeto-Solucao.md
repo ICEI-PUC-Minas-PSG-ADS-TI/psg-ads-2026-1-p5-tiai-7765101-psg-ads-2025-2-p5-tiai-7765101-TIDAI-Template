@@ -1,198 +1,194 @@
 
 # 4. Projeto da Solução
 
-> ⚠️ **Aviso aos Squads (Software House)**
->
-> Esta seção **não deve ser preenchida integralmente antes da codificação**.
-> Trata-se de um **Documento Vivo**, que deverá ser atualizado **incrementalmente a cada Sprint**, refletindo fielmente o código real implementado.
-
----
-
 ## 4.1 Arquitetura da Solução (Sprint 1 e 2)
-
-Apresente um **diagrama macro** demonstrando como os componentes do sistema se comunicam.
-
-A arquitetura deve refletir o modelo de **fatias verticais**, evidenciando o fluxo:
 
 **Front-end → API (Back-end) → Banco de Dados**
 
-Semelhante à imagem abaixo:
-
-![Exemplo de Arquitetura](https://uds.com.br/blog/wp-content/uploads/2024/09/Imagem-1-Comparativo-ilustrativo-das-diferencas-entre-front-end-e-back-end.jpg)
-
-
-
- **Fonte:** [Guia Completo de Desenvolvimento de Software - UDS](https://uds.com.br/blog/desenvolvimento-de-software-guia-completo/) <br><br>
- 
- ### 📎 Inserir o Diagrama de Arquitetura do Projeto do Grupo
-🚨 O grupo deverá inserir aqui a imagem
-
-
----
-🔧**Ferramentas recomendadas:**
-- Draw.io
-- Lucidchart
-- Figma
+![Exemplo de Arquitetura](images/diagrama-emotai.png)
 
 ---
 
 ## 4.2 Tecnologias Utilizadas (Sprint 1)
 
-Descreva as tecnologias, linguagens, frameworks, bibliotecas e serviços escolhidos pelo Squad.
-
 | Dimensão | Tecnologia Escolhida |
 |----------|----------------------|
-| Banco de Dados (SGBD) | Ex: SQL Server, PostgreSQL ou MongoDB |
-| Back-end (API) | Ex: C# (.NET Core) |
-| Front-end / Mobile | Ex: HTML + CSS + JavaScript, React ou Flutter |
-| Hospedagem / Deploy | Ex: Azure, AWS, Render ou Railway |
+| Banco de Dados (SGBD) | SQL Server |
+| Back-end (API) | C# (.NET Core) |
+| Front-end / Mobile | React + TypeScript |
+| Hospedagem / Deploy |  |
 | Gestão e Versionamento | GitHub e GitHub Projects (Kanban) |
-
- ⚠️ **Observação:**
- - GitHub Pages não executa back-end.
- - Utilize apenas tecnologias realmente implementadas.
 
 ---
 
 ##  4.3 Wireframes ou Mockups (A partir da Sprint 2)
 
-Apresente os protótipos das telas (Wireframes/Mockups) apenas das funcionalidades que estão sendo implementadas na Sprint atual.
+## 📌 Tela de Cadastro (RF-01)
 
-Cada Wireframe ou Mockups devem estar associados a pelo menos:
+**História associada:** Como usuário, quero me cadastrar na plataforma informando meus dados e rotina, para que eu possa receber um apoio personalizado de acordo com o meu perfil.
 
-- Um Requisito Funcional (RF-XX)
-- Uma História de Usuário
+**Descrição:** Interface para coleta de dados iniciais, preferências e hábitos do usuário. Os dados são validados no backend para garantir a integridade da personalização do suporte emocional.
 
+![Tela de Cadastro](images/tela-de-cadastro.png)
 
-## 📌 Exemplo Ilustrativo – Tela de Cadastro (RF-01)
+## 📌 Página Inicial
 
-**História associada:** Como usuário, quero criar uma conta para acessar o sistema.
+### Diário de Sentimentos (RF-02)
 
-Representação simplificada do Wireframe:
+**História associada:** Como usuário, quero registrar como me sinto e escrever sobre o meu dia, para que eu possa manter um histórico das minhas reflexões e sentimentos.
 
-<img src="images/TelaCadastro.png" width="80%">
+**Descrição:** Espaço para entrada de texto e seleção de emojis representativos de humor. Permite a persistência de registros diários vinculados ao perfil do usuário.
 
-**Descrição:** A interface contempla todos os campos exigidos pelo RF-01 e permite persistência no banco após validação no backend.
+### Dashboard de Emoções (RF-03)
 
----
-🔧 **Ferramentas sugeridas:**
-- Figma  
-- MarvelApp  
-- Balsamiq  
----
+**História associada:** Como usuário, quero visualizar gráficos com a minha tendência de humor, para que eu consiga identificar padrões emocionais ao longo da minha semana.
 
-### 📎 Inserir AQUI Wireframes/ Mockups do Projeto de Software
+**Descrição:** Painel visual que consome os dados do diário para gerar gráficos de linha ou barras, facilitando a visualização da oscilação emocional em períodos de 7 dias.
 
-🚨 O grupo deverá inserir aqui a imagem
+### Exercícios de Respiração (RF-07) e Central de Ajuda e Crise (RF-08)
 
+História associada: Como usuário, quero realizar sessões guiadas de respiração, para que eu consiga reduzir o estresse e a ansiedade de forma prática dentro da plataforma; quero encontrar contatos de órgãos competentes de saúde mental, para que eu saiba onde buscar ajuda profissional externa de forma rápida e segura.
 
+Descrição: Tela interativa com guia visual que orienta o usuário em técnicas de respiração + seção de acesso rápido contendo números de emergência (como o CVV)
+
+![Página Inicial e Dashboard](images/pagina-inicial.png)
+
+## 📌 Linha do Tempo (RF-04 e RF-05)
+
+**História associada:** Como usuário, quero ver meus registros antigos em uma linha do tempo e filtrá-los, para que eu possa reler momentos específicos e entender minha evolução emocional.
+
+**Descrição:** Lista cronológica de registros anteriores com suporte a filtros por data ou tipo de sentimento, permitindo o resgate rápido de memórias e reflexões.
+
+![Linha do tempo](images/linha-do-tempo.png)
+
+## 📌 Chat de Apoio (RF-06)
+
+**História associada:** Como usuário, quero interagir com um chat de apoio, para que eu tenha um espaço imediato para conversar e desabafar em momentos de necessidade.
+
+**Descrição:** Interface de chat em tempo real projetada para oferecer escuta ativa e suporte imediato através de processamento de linguagem natural.
+
+![Chat de Apoio](images/chat-de-apoio.png)
 
 ---
 
 ## 4.4 Modelagem de Dados (Sprint 2 e 3)
 
-O sistema exige persistência de dados.
-
-A documentação do banco seguirá a abordagem de **entrega contínua**, sendo expandida conforme evolução do projeto.
-
----
-
 ### 4.4.1 Script Físico (Entrega na Sprint 2 - MVP)
 
-Para a primeira fatia vertical (MVP), o Squad deverá entregar o **script de criação das tabelas ou coleções utilizadas**.
-
-#### 🔹 Para Banco Relacional (SQL)
-
-Incluir:
-
-- Comandos `CREATE TABLE`
-- Definição de chave primária (PK)
-- Definição de chaves estrangeiras (FK)
-
-**Exemplo:**
-
 ```sql
-CREATE TABLE Usuario (
-    Id INT PRIMARY KEY,
-    Nome VARCHAR(100),
-    Email VARCHAR(150) UNIQUE,
-    Senha VARCHAR(200)
-);
+USE [EmotIA]
+
+GO
+
+SET ANSI_NULLS ON
+
+GO
+
+SET QUOTED_IDENTIFIER ON
+
+GO
+
+CREATE TABLE [dbo].[BreathingLogs](
+
+[Id] [int] IDENTITY(1,1) NOT NULL,
+
+[UserId] [uniqueidentifier] NOT NULL,
+
+[StartTime] [datetime2](7) NOT NULL,
+
+[EndTime] [datetime2](7) NOT NULL,
+
+ CONSTRAINT [PK_BreathingLogs] PRIMARY KEY CLUSTERED 
+
+(
+
+[Id] ASC
+
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+
+) ON [PRIMARY]
+
+GO
+
+SET ANSI_NULLS ON
+
+GO
+
+SET QUOTED_IDENTIFIER ON
+
+GO
+
+CREATE TABLE [dbo].[Emotions](
+
+[Id] [uniqueidentifier] NOT NULL,
+
+[UserId] [uniqueidentifier] NOT NULL,
+
+[Emotion] [nvarchar](max) NOT NULL,
+
+[CreatedAt] [datetime2](7) NOT NULL,
+
+[Diary] [nvarchar](max) NULL,
+
+ CONSTRAINT [PK_Emotions] PRIMARY KEY CLUSTERED 
+
+(
+
+[Id] ASC
+
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+
+SET ANSI_NULLS ON
+
+GO
+
+SET QUOTED_IDENTIFIER ON
+
+GO
+
+CREATE TABLE [dbo].[Users](
+
+[Id] [uniqueidentifier] NOT NULL,
+
+[Nome] [nvarchar](max) NOT NULL,
+
+[Email] [nvarchar](max) NOT NULL,
+
+[SenhaHash] [nvarchar](max) NOT NULL,
+
+[Sobrenome] [nvarchar](max) NOT NULL,
+
+ CONSTRAINT [PK_Users] PRIMARY KEY CLUSTERED 
+
+(
+
+[Id] ASC
+
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+
+ALTER TABLE [dbo].[Users] ADD  DEFAULT (N'') FOR [Sobrenome]
+
+GO
 ```
 
----
+### 📁 Arquivo .sql
 
-### Para Banco NoSQL
+O arquivo .sql ou .js está salvo na pasta: src/bd
 
-Incluir a estrutura dos documentos JSON (Schema).
-
-**Exemplo:**
-
-```json
-{
-  "nome": "João Silva",
-  "email": "joao@email.com",
-  "senha": "hash_da_senha"
-}
-```
-
-### 📁 Obrigatório
-
-O arquivo .sql ou .js deve ser salvo na pasta: src/bd
-
- - É permitido colar um trecho do script no README apenas para visualização rápida.
- 
----
 ### 4.4.2 Representação do Modelo Físico de Dados (Entrega na Sprint 3 - Core)
 
-
-> **Fundamentação:** Os modelos de dados físicos fornecem detalhes minuciosos que auxiliam administradores e desenvolvedores na implementação da lógica de negócios em um banco de dados real.
-> Eles incluem elementos não especificados no modelo lógico, como:
-> - Tipos de dados específicos da plataforma
-> - Restrições
-> - Índices
-> - Triggers (quando aplicável)
-> - Procedimentos armazenados (quando aplicável)
->
->Por representarem um banco real, devem respeitar:
-> - Convenções de nomenclatura
-> - Restrições da plataforma
-> - Uso adequado de palavras reservadas <br>
-
-
-**Exemplo:**
-
-<img src="https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2021/11/09/BDB-1321-image005.png" width="85%">
-
-**FONTE:** <https://aws.amazon.com/pt/compare/the-difference-between-logical-and-physical-data-model/>
-
-<br>O grupo deverá gerar um diagrama físico do banco de dados (estrutura real das tabelas), evidenciando PKs, FKs e relacionamentos, conforme implementado no código.
-
-Este modelo deve exibir:
-- Tabelas ou coleções existentes
-- Atributos com seus respectivos tipos de dados
-- Chaves Primárias (PK)
-- Chaves Estrangeiras (FK)
-- Relacionamentos entre tabelas
-- Restrições implementadas (quando aplicável)
+![Diagrama de Banco de Dados](images/Diagrama-de-banco-de-dados.png)
 
 ---
 
-### 📌 Requisitos Obrigatórios
+### Classes UML
 
-- O diagrama deve representar fielmente o banco já implementado.
-- Deve refletir exatamente o que foi criado nas Sprints 2 e 3.
-- Não incluir tabelas que não existam no código.
-- Deve contemplar o controle de acesso de usuários, quando implementado.
-- Deve respeitar as convenções e restrições da plataforma utilizada.
-
----
-
-### 📎 Representação do Modelo Físico de Dados
-🚨 O grupo deverá inserir aqui a imagem do diagrama físico de dados.
-
----
-🔧**Ferramentas Sugeridas**
-- MySQL Workbench (engenharia reversa automática)
-- DbDesigner
-- Lucidchart
+![Classes](images/Classes.png)
