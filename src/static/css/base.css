@@ -1,0 +1,281 @@
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar-custom {
+    background: #E0D4FF;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.navbar-brand {
+    font-weight: 900;
+    color: #333;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 12px;
+    object-fit: cover;
+}
+
+.logo-text {
+    font-size: 28px;
+    color: #333;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 24px;
+    margin: 0;
+    padding-left: 0;
+}
+
+.nav-link {
+    color: #333;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #9810FA;
+}
+
+.header-home-link {
+    color: #9810FA;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-name {
+    color: #333;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-login,
+.btn-logout {
+    background: #9810FA;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 6px;
+    padding: 8px 20px;
+    text-decoration: none;
+}
+
+.btn-login:hover,
+.btn-logout:hover {
+    background: #c06fe0;
+}
+
+.main-content {
+    flex: 1;
+    padding: 60px 20px;
+}
+
+.messages-container {
+    margin-bottom: 24px;
+}
+
+.alert {
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.alert-error,
+.alert-danger {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+/* FOOTER */
+.footer-custom {
+    background: #E0D4FF;
+    padding: 50px 0 30px;
+    margin-top: auto;
+    width: 100%;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-logo-text {
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+}
+
+.icon-footer {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.footer-contact-col {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-social-col {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-heading {
+    font-size: 17px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #111;
+}
+
+.footer-text {
+    color: #333;
+    font-size: 13px;
+
+}
+
+.footer-copy {
+    font-size: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: #e09bf1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.social-icon img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-col {
+        width: 100%;
+    }
+
+    .footer-contact-col,
+    .footer-social-col {
+        justify-content: center;
+    }
+
+    .contact-wrapper,
+    .social-wrapper {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}

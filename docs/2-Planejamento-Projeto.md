@@ -12,6 +12,7 @@ O projeto adota uma metodologia ágil, simulando o ambiente de uma Software Hous
 <br>Todos os integrantes são **Desenvolvedores Full-Stack** e devem implementar **Fatias Verticais (Vertical Slices)**.
 
 ✔️ Cada membro deve entregar a funcionalidade completa:  
+
 **Banco de Dados → API → Tela**
 
 ---
@@ -82,10 +83,10 @@ Os papéis abaixo são apenas para organização do time.
 
 ##  Definição dos Papéis – Sprint 1
 
-- 👨‍💻 Tech Lead:
-- 🗄️ Arquiteto de Dados:
-- 🧪 Gerente de Qualidade:
-- 📋 Facilitador Ágil:
+- 👨‍💻 Tech Lead: Fredson Marinho Almeida Borges
+- 🗄️ Arquiteto de Dados: Fancisco Henrique de Moura
+- 🧪 Gerente de Qualidade: Diego Rodrigues da Cruz
+- 📋 Facilitador Ágil: Camila Machado Pires Maia
 
 > Caso os papéis mudem nas próximas Sprints, atualizar neste documento.
 
@@ -133,44 +134,44 @@ O projeto pode utilizar a aba **Projects** do GitHub, porém é **OBRIGATÓRIO p
 
 # 🟢 Sprint 1 – Setup
 
-| Responsável | Papel | Tarefa | Início | Prazo | Status |
-|-------------|--------|--------|--------|--------|--------|
-|             |        | Preencher Visão do Produto, ODS e Backlog no README | 12/03 | 15/03 | ❌ |
-|             |        | Criar instância do Banco de Dados | 12/03 | 16/03 | ❌ |
-|             |        | Criar repositório e estruturar pastas | 12/03 | 18/03 | ❌ |
-|             |        | Criar tela Hello World conectada à API | 15/03 | 20/03 | ❌ |
+| Responsável                    | Papel                | Tarefa                                                      | Início | Prazo | Status |
+|--------------------------------|----------------------|-------------------------------------------------------------|--------|-------|--------|
+| Camila Machado Pires Maia      | Facilitador Ágil     | Criar repositório, desenvolver tela de "Login" e formatação | 26/02  | 12/03 | ✔️ |
+| Diego Rodrigues da Cruz        | Gerente de Qualidade | Preencher o README.md e Planejamento-Projeto.md             | 26/02  | 12/03 | ✔️ |
+| Francisco Henrique de Moura    | Arquiteto de Dados   | Elaborar o Contexto.md e organizar a estrutura de páginas   | 26/02  | 12/03 | ✔️ |
+| Fredson Marinho Almeida Borges | Tech Lead            | Criar instância do Banco de Dados                           | 26/02  | 12/03 | ✔️ |
 
 ---
 
 # 🟡 Sprint 2 – MVP
 
-| Responsável | Papel | Tarefa | Início | Prazo | Status |
-|-------------|--------|--------|--------|--------|--------|
-|             |        | Gerar Script do Banco de Dados | 21/03 | 24/03 | ❌ |
-|             |        | Desenvolver Fatia 1 (BD + API + Tela) | 22/03 | 30/03 | ❌ |
-|             |        | Documentar Requisitos do MVP | 25/03 | 02/04 | ❌ |
-|             |        | Revisão técnica e Merge | 02/04 | 05/04 | ❌ |
+| Responsável                    | Papel                | Tarefa                                                                                                                                                  | Início | Prazo | Status |
+|--------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|--------|
+| Camila Machado Pires Maia      | Facilitador Ágil     | Documentação Técnica (Especificacao.md), Wireframes e Tela Cadastro (front/back)                                                                        | 19/03  | 06/04 | ✔️    |
+| Diego Rodrigues da Cruz        | Gerente de Qualidade | Desenvolvimento da Tela Registro de Humor (Front)                                                                                                       | 19/03  | 06/04 | ✔️    |
+| Francisco Henrique de Moura    | Arquiteto de Dados   | Integração do banco de dados PostgreSQL com Django e configuração do ambiente Docker                                                                    | 19/03  | 06/04 | ✔️    |
+| Fredson Marinho Almeida Borges | Tech Lead            | Dockerização do PostgreSQL, implementação do backend (Cadastro/Humor) com persistência real e realização de testes de integração e ponta a ponta (E2E)  | 19/03  | 06/04 | ✔️    |
 
 ---
 
 # 🔵 Sprint 3 – Core
 
-| Responsável | Papel | Tarefa | Início | Prazo | Status |
-|-------------|--------|--------|--------|--------|--------|
-|             |        | Implementar Regra de Negócio Y | 06/04 | 15/04 | ❌ |
-|             |        | Implementar Cálculo/Processo Z | 06/04 | 15/04 | ❌ |
-|             |        | Atualizar DER via Engenharia Reversa | 16/04 | 20/04 | ❌ |
-|             |        | Atualizar Diagrama de Classes | 16/04 | 23/04 | ❌ |
+| Responsável                    | Papel                | Tarefa                                                        | Início | Prazo | Status |
+|--------------------------------|----------------------|---------------------------------------------------------------|--------|-------|--------|
+| Camila Machado Pires Maia      | Facilitador Ágil     | HomePage funcional, Documentação Técnica completa e Implementação de edição, exclusão e filtro por data | 09/04  | 29/04 | ✔️    |
+| Diego Rodrigues da Cruz        | Gerente de Qualidade | Funcionalidade de Editar perfil do usuário (visualizar e editar informações pessoais)                                | 09/04  | 07/05 | ✔️    |
+| Francisco Henrique de Moura    | Arquiteto de Dados   | ⁠Emitir alerta ao tentar acessar histórico de registros/Funcionalidade de dashboard  | 09/04  | 29/04 |  ✔️ |
+| Fredson Marinho Almeida Borges | Tech Lead            | Atualização de Documentação Técnica (Requisitos, Diagramas) e Criação da Documentação de Engenharia Reversa                               | 09/04  | 07/05 | ✔️    |
 
 ---
 
 # 🔴 Sprint 4 – Finalização
 
-| Responsável | Papel | Tarefa | Início | Prazo | Status |
-|-------------|--------|--------|--------|--------|--------|
-|             |        | Correção de bugs | 22/05 | 05/06 | ❌ |
-|             |        | Finalizar relatórios e dashboards | 01/06 | 15/06 | ❌ |
-|             |        | Preencher Relatório APC | 10/06 | 20/06 | ❌ |
-|             |        | Testes finais e consolidar README | 15/06 | 25/06 | ❌ |
+| Responsável                    | Papel                | Tarefa | Início | Prazo | Status |
+|--------------------------------|----------------------|--------|--------|--------|--------|
+| Camila Machado Pires Maia      | Facilitador Ágil     | Correção de bugs | 22/05 | 05/06 | ❌ |
+| Diego Rodrigues da Cruz        | Gerente de Qualidade | Finalizar relatórios e dashboards | 01/06 | 15/06 | ❌ |
+| Francisco Henrique de Moura    | Arquiteto de Dados   | Preencher Relatório APC | 10/06 | 20/06 | ❌ |
+| Fredson Marinho Almeida Borges | Tech Lead            | Testes finais e consolidar README | 15/06 | 25/06 | ❌ |
 
 ---
