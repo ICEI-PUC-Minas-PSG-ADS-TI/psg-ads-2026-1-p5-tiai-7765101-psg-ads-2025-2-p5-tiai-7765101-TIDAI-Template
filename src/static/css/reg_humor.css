@@ -1,0 +1,305 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  max-width: 1280px;
+  padding: 50px 60px;
+  margin: 0 auto;
+}
+
+#header {
+  width: 100%;
+  height: 8em;
+  padding: 10px 50px;
+  background-color: #dcccff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.imgLogo {
+  width: 100px;
+  height: 100px;
+  margin-right: 15px;
+}
+
+.paragLogo {
+  font-size: larger;
+  font-weight: bold;
+}
+
+#header_config {
+  width: 30%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+#hUser {
+  display: flex;
+  align-items: center;
+}
+
+#hUser>p {
+  color: #9810fa;
+  font-size: 1.1em;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+#buttonSair {
+  color: white;
+  background-color: #9810fa;
+  border: #9810fa;
+  font-size: 1.1em;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+#buttonSair:hover {
+  background-color: #8106da;
+}
+
+#divbuttonPages {
+  padding-bottom: 3em;
+}
+
+.buttonPages {
+  background: white;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 6px 16px;
+  border: 1px solid #eadfdf;
+}
+
+.buttonPages:hover {
+  background-color: #8106da;
+  color: white;
+}
+
+#buttonRegHumor {
+  background-color: black;
+  color: white;
+}
+
+#buttonRegHumor:hover {
+  background-color: rgb(100, 98, 98);
+}
+
+#divHumors {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+  border: 3px #00000008 solid;
+  box-shadow: 0px 0px 5px 0px #000000ab;
+}
+
+.buttonsHumors {
+  font-weight: bold;
+  padding: 40px;
+  background: white;
+  border-radius: 18px;
+  border: 3px solid #eadfdf;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buttonsHumors:hover {
+  background: #9810fa;
+  color: white;
+}
+
+.iconsHumors {
+  font-size: 28px;
+  color: #c606da;
+  padding: 8px;
+}
+
+#inputData {
+  margin-left: 55px;
+}
+
+#divIntensidade {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+input[type="range"] {
+  width: 60%;
+  appearance: none;
+  height: 10px;
+  background: #dfdede;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* bolinha */
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border: 2px black solid;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #4a6cf7;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#divRadius {
+  margin-left: 80px;
+}
+
+.valores {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: 14px;
+  width: 60%;
+  font-weight: bold;
+}
+
+#valorAtual {
+  color: #8106da;
+  font-weight: bold;
+}
+
+#inputObs {
+  width: 95%;
+  height: 110px;
+  border: 2px #9810fa solid;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.tags {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 20px;
+  gap: 10px;
+  border: 2px #9810fa solid;
+  border-radius: 12px;
+  width: 95%;
+}
+
+/* esconde checkbox */
+.tags input {
+  display: none;
+}
+
+/* estilo padrão */
+.tags label {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+  border: 1px solid #eadfdf;
+  font-weight: bold;
+}
+
+/* hover */
+.tags label:hover {
+  background: #ddd;
+}
+
+/* quando estiver marcado */
+.tags input:checked+label {
+  background: #9810fa;
+  color: white;
+}
+
+#botoes {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 99%;
+}
+
+#botoes button {
+  flex: 1;
+  height: 35px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#buttonSalvarReg {
+  background-color: #9810fa;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#footer {
+  width: 100%;
+  height: 8em;
+  padding: 10px 50px;
+  background-color: #dcccff;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-container>div {
+  flex: 1;
+}
+
+.Logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#contatos {
+  width: 100%;
+  text-align: center;
+}
+
+#social {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sociais {
+  font-size: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
